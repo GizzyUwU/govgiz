@@ -7,7 +7,6 @@ import { Breadcrumb } from "./components/Breadcrumb";
 import { Buttons } from "./components/Buttons";
 import { A } from "@solidjs/router";
 import "./css/index.css";
-import Plausible from "./analytics";
 
 async function fetchWebring() {
   const res = await fetch("https://webring.hackclub.com/members.json");
@@ -120,9 +119,6 @@ export default function App() {
               content="GOV.Giz - The best place to find Gizzy services and information."
             />
             <Meta name="twitter:image" content="https://gizzy.gay/88x31.svg" />
-            <ErrorBoundary fallback={() => null}>
-              <Plausible />
-            </ErrorBoundary>
             <div
               style={{
                 display: "flex",
